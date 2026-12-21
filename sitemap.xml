@@ -6,23 +6,23 @@
   <!-- PAGE 1 : HOMEPAGE -->
   <url>
     <loc>https://mysaleshelp.com/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://mysaleshelp.com/images/sales-training-infographic.png</image:loc>
+      <image:loc>https://mysaleshelp.com/images/sales-training-infographic.webp</image:loc>
       <image:title>Sales training infographic: intrinsic buyer motivators and the six-step conversion process</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://mysaleshelp.com/images/sales-objection-handling-spin-wheel-helper.png</image:loc>
+      <image:loc>https://mysaleshelp.com/images/sales-objection-handling-spin-wheel-helper.webp</image:loc>
       <image:title>Spin the objection overcoming wheel</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://mysaleshelp.com/images/best-sales-trainer.png</image:loc>
+      <image:loc>https://mysaleshelp.com/images/best-sales-trainer.webp</image:loc>
       <image:title>Zach Wennstedt, sales trainer</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://mysaleshelp.com/images/online-sales-coach.jpg</image:loc>
+      <image:loc>https://mysaleshelp.com/images/online-sales-coach.webp</image:loc>
       <image:title>Online sales coaching session</image:title>
     </image:image>
   </url>
@@ -30,7 +30,7 @@
   <!-- PAGE 2 : OBJECTION HANDLING LIBRARY -->
   <url>
     <loc>https://mysaleshelp.com/objection-library/</loc>
-    <lastmod>2026-08-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -38,7 +38,7 @@
   <!-- PAGE 3 : SALES GLOSSARY -->
   <url>
     <loc>https://mysaleshelp.com/sales-glossary/</loc>
-    <lastmod>2026-08-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -46,28 +46,78 @@
   <!-- PAGE 4 : SALES TRAINING PROGRAMS -->
   <url>
     <loc>https://mysaleshelp.com/sales-training-programs/</loc>
-    <lastmod>2026-09-03</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
+    <lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
   </url>
 
   <!-- PAGE 5 : SALES TRAINING MAKEOVER -->
   <url>
     <loc>https://mysaleshelp.com/sales-training-makeover/</loc>
-    <lastmod>2026-09-03</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
+    <lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
   </url>
 
   <url>
     <loc>https://mysaleshelp.com/in-home-sales-training/</loc>
-    <lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://mysaleshelp.com/how-to-close-a-sale/</loc>
-    <lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://mysaleshelp.com/sales-follow-up-scripts/</loc>
-    <lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://mysaleshelp.com/how-to-choose-a-sales-trainer/</loc>
+    <lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://mysaleshelp.com/objection-drill-scorecard/</loc>
+    <lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://mysaleshelp.com/objection-library/i-need-to-think-about-it/</loc>
+    <lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://mysaleshelp.com/objection-library/price-is-too-high/</loc>
+    <lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://mysaleshelp.com/objection-library/i-need-to-talk-to-my-spouse/</loc>
+    <lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://mysaleshelp.com/objection-library/getting-other-bids/</loc>
+    <lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://mysaleshelp.com/objection-library/send-me-the-quote/</loc>
+    <lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://mysaleshelp.com/objection-library/cant-afford-it-right-now/</loc>
+    <lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://mysaleshelp.com/objection-library/wait-until-spring/</loc>
+    <lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://mysaleshelp.com/objection-library/other-company-is-cheaper/</loc>
+    <lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
 
 </urlset>

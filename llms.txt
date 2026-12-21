@@ -4,9 +4,19 @@
 
 ## Free tools
 - [Objection engine, objection wheel and sales arcade](https://mysaleshelp.com/): type a buyer's exact words and get a response to practice; spin for random objection drills; quick sales games.
+- [Objection drill scorecard](https://mysaleshelp.com/objection-drill-scorecard/): score a sales role-play on seven skills (discovery, price conditioning, tie-downs, trial closes, objection handling, close, next step), see the weakest one, and get a specific drill. Printable, runs in the browser.
 
 ## Guides
-- [Sales objection handling library](https://mysaleshelp.com/objection-library/): talk tracks for common sales objections.
+- [Sales objection handling library](https://mysaleshelp.com/objection-library/): talk tracks for 216 sales objections in twelve families.
+- ["I need to think about it"](https://mysaleshelp.com/objection-library/i-need-to-think-about-it/): what the stall means, a word-for-word talk track, phone version, prevention and drill.
+- ["Your price is too high"](https://mysaleshelp.com/objection-library/price-is-too-high/): diagnosing sticker shock without discounting.
+- ["I need to talk to my spouse"](https://mysaleshelp.com/objection-library/i-need-to-talk-to-my-spouse/): telling a real second decision-maker from a shield.
+- ["We're getting other bids"](https://mysaleshelp.com/objection-library/getting-other-bids/): the six-point bid comparison checklist and earning the last look.
+- ["Just email me the quote"](https://mysaleshelp.com/objection-library/send-me-the-quote/): sending a quote with a booked walkthrough.
+- ["We can't afford it right now"](https://mysaleshelp.com/objection-library/cant-afford-it-right-now/): total, monthly or timing, and the honest answer to each.
+- ["We want to wait until spring"](https://mysaleshelp.com/objection-library/wait-until-spring/): timing objections handled with honest urgency only.
+- ["The other company is cheaper"](https://mysaleshelp.com/objection-library/other-company-is-cheaper/): comparing a lower bid line by line.
+- [How to choose a sales trainer](https://mysaleshelp.com/how-to-choose-a-sales-trainer/): ten questions to ask, red flags, what an engagement should include, in-person vs virtual training.
 - [In-home sales training](https://mysaleshelp.com/in-home-sales-training/): kitchen-table sequence, opening and price scripts, and objection talk tracks for contractors and remodelers.
 - [How to close a sale](https://mysaleshelp.com/how-to-close-a-sale/): trial close questions, the A/B alternative close, and role-play drills.
 - [Sales follow-up scripts](https://mysaleshelp.com/sales-follow-up-scripts/): recap emails, follow-up calls, voicemails, permission-based texts, and the close-the-file message.
@@ -18,4 +28,4 @@
 
 ## Contact
 - Toll-free: 1-800-481-8638
-- Denver, Colorado
+- Headquartered in Denver, Colorado; sales training delivered in all 50 US states and Canada, including in-person ride-alongs
