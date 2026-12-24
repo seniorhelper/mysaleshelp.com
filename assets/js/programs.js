@@ -179,7 +179,7 @@ var ROI_TEXT="";
   if(!$("#rcQ")) return;
 
   var SUBJ={
-   val :{n:"Value Building",       col:"#E85C16", crit:true},
+   val :{n:"Value Building",       col:"#C24A0B", crit:true},
    diff:{n:"Differentiation",      col:"#5C4E9E", crit:true},
    prc :{n:"Price Conditioning",   col:"#1F6E9C", crit:true},
    cls :{n:"Closing Technique",    col:"#0F6157", crit:false},
